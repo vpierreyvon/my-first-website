@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(145deg, #572e41 0%, #53303c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', system-ui, 'Georgia', serif;
+  padding: 1.5rem;
+}
+
+.love-card {
+  max-width: 720px;
+  width: 100%;
+  background: #fffef7;
+  border-radius: 48px 32px 56px 32px;
+  box-shadow: 0 30px 45px -20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.love-card:hover {
+  transform: scale(1.01);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #5e2b35, #7e3d4d);
+  padding: 1.5rem 2rem;
+  border-radius: 48px 32px 0 0;
+  text-align: center;
+}
+
+.card-header h1 {
+  font-size: 2rem;
+  color: white;
+  font-family: 'Georgia', serif;
+}
+
+.card-header p {
+  color: #fff0e7;
+  margin-top: 6px;
+  font-size: 1rem;
+}
+
+.letter-body {
+  padding: 2rem 2.5rem;
+}
+
+.greeting {
+  font-size: 1.6rem;
+  font-family: 'Georgia', serif;
+  color: #b13e5c;
+  border-left: 5px solid #f7a1b9;
+  padding-left: 18px;
+  margin-bottom: 1.5rem;
+}
+
+.message {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: #2d2a2b;
+  margin: 1.5rem 0;
+  white-space: pre-line;
+}
+
+.signature {
+  text-align: right;
+  border-top: 2px dashed #ffcbd9;
+  padding-top: 1.2rem;
+  font-style: italic;
+  color: #a83e5a;
+}
+
+.signature strong {
+  font-size: 1.2rem;
+  color: #7e3147;
+}
+
+.interactive-zone {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0 15px 0;
+}
+
+.surprise-btn {
+  background: #ffdfe8;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 60px;
+  color: #b33e60;
+  cursor: pointer;
+  transition: all 0.25s;
+  font-family: inherit;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.surprise-btn:hover {
+  background: #ffc1d2;
+  transform: scale(0.97);
+}
+
+/* Message secret doux qui s'ouvre/ferme */
+.hidden-message {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s ease-out, padding 0.3s ease, margin 0.3s ease;
+  background: #fff1f4;
+  border-radius: 38px;
+  text-align: center;
+  margin-top: 0;
+  padding: 0 1.2rem;
+}
+
+.hidden-message.show {
+  max-height: 200px;
+  padding: 1.2rem 1.2rem;
+  margin-top: 15px;
+  border: 1px solid #ffbecf;
+}
+
+/* Poem section */
+.poem-section {
+  background: #fef5f8;
+  padding: 1rem;
+  border-radius: 32px;
+  margin-top: 25px;
+  text-align: center;
+  color: #9f516e;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+/* La ligne Peulh est cachée par défaut */
+.peulh-line {
+  display: none;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed #ffb7c5;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #c97e2c;
+}
+
+.peulh-line.show {
+  display: block;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.7rem;
+  color: #d28faa;
+}
+
+@media (max-width: 560px) {
+  .letter-body {
+    padding: 1.3rem;
+  }
+  .card-header h1 {
+    font-size: 1.5rem;
+  }
+  .greeting {
+    font-size: 1.3rem;
+  }
+}

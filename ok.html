@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>6 mois 🤍 — Douce lettre d'amour</title>
+  <link rel="stylesheet" href="ok.css">
+</head>
+<body>
+
+<div class="love-card">
+  <div class="card-header">
+    <h1>Ma Binette❤️</h1>
+    <p>Légé wé pour toi paé yai pas djai😉</p>
+  </div>
+
+  <div class="letter-body">
+    <div class="greeting">Ma princesse,</div>
+
+    <div class="message">
+       Je t'aime❤️<br><br>tu es une fille en or et tu mérites d'être heureuse (avec moi😉)<br><br>Tu es une fille merveilleuse, n'oublie jamais cela<br><br>Joyeux anniversaire fils😉 
+    </div>
+
+    <div class="signature">
+      ça vient du coeur hein,<br>
+      <strong>✨ Ton Mari ✨</strong>
+    </div>
+
+    <div class="interactive-zone">
+      <button class="surprise-btn" id="revealBtn">vzy appuie😉🤍</button>
+    </div>
+
+    <!-- Message secret doux -->
+    <div id="secretMessage" class="hidden-message">
+      <strong>anniversaire ya pas dabali? Crêpes là sa rassasit pas djan</strong><br><br>
+      <strong>Adja peut pas faire un danhere we quoi?</strong><br><br>
+      <strong>Et puis Bien là?</strong>
+    </div>
+
+    <!-- Poem section : la phrase Peulh est à l'intérieur -->
+    <div class="poem-section">
+      <div id="peulhLine" class="peulh-line">
+        trop red flag🚩🚩<br>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>Légé texte sur tiktok mais blc ça vient du coeur😉</footer>
+
+<script>
+  const btn = document.getElementById('revealBtn');
+  const secretMsg = document.getElementById('secretMessage');
+  const peulhLine = document.getElementById('peulhLine');
+
+  btn.addEventListener('click', () => {
+    // Ouvre/ferme le message secret doux
+    secretMsg.classList.toggle('show');
+    // Affiche/cache la phrase Peulh dans la section poème
+    peulhLine.classList.toggle('show');
+    
+    if (secretMsg.classList.contains('show') || peulhLine.classList.contains('show')) {
+      btn.innerHTML = 'faut pas forget Tiramisu là hein';
+    } else {
+      btn.innerHTML = 'vzy appuie😉🤍';
+    }
+  });
+</script>
+
+</body>
+</html>
